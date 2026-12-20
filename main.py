@@ -1,10 +1,14 @@
-"""The Funniest Text Your Dog Would Send You (v1 draft)."""
+"""The Funniest Text Your Dog Would Send You.
+
+Final (v2): dog as a deadpan contractor filing an invoice;
+105 of 160 characters.
+"""
 
 import os
 
 TEXT = (
-    "The mailman tried to assassinate the front door again today, but I "
-    "barked so heroically he fled the continent; please wire payment in cheese."
+    "The mailman attacked the front door again. I barked him off the "
+    "premises; please remit my fee in cheddar."
 )
 
 LIMIT = 160
